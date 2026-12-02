@@ -1,0 +1,18 @@
+{
+  "name": "carpuncle-github-app",
+  "version": "0.1.0",
+  "description": "Erstellt GitHub-Apps regelkonform für Carpuncle Cloud: Formularblatt mit sicheren Standards zu jedem Feld der deutschen GitHub-Oberfläche, geprüftes App-Manifest (Test-GitHubAppManifest.ps1), Sperre für Webhook-, Callback-, Redirect- und Setup-URLs auf Lana-/Carpuncle-Infrastruktur (LANA_RUNTIME_GUARD), Webhook-Geheimnis nur im env-Ordner (New-GitHubAppWebhookSecret.ps1) und GitLab-Weg für Lana-Integrationen.",
+  "author": {
+    "name": "Carpuncle Cloud"
+  },
+  "keywords": [
+    "carpuncle",
+    "github-app",
+    "gitlab",
+    "lana-ki",
+    "manifest",
+    "powershell",
+    "sicherheit",
+    "webhook"
+  ]
+}

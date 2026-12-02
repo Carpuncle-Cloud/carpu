@@ -1,0 +1,17 @@
+{
+  "name": "carpuncle-plugins",
+  "owner": {
+    "name": "Carpuncle Cloud"
+  },
+  "metadata": {
+    "description": "Claude-Code-Plugins von Carpuncle Cloud. Dieses Repository dient nur als Bezugsquelle der Hilfswerkzeuge, nicht als Laufzeitkomponente von Lana KI."
+  },
+  "plugins": [
+    {
+      "name": "carpuncle-github-app",
+      "source": "./plugins/carpuncle-github-app",
+      "description": "Erstellt GitHub-Apps regelkonform ausserhalb der Lana-Laufzeit: Formularblatt mit sicheren Standards, geprüftes App-Manifest, Sperre für Lana-Ziele (LANA_RUNTIME_GUARD), Webhook-Geheimnis nur im env-Ordner und GitLab-Weg für Lana-Integrationen.",
+      "version": "0.1.0"
+    }
+  ]
+}
